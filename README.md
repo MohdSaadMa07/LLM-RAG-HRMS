@@ -5,4 +5,4 @@ Human Resource Management System powered by LLM and Retrieval-Augmented Generati
 ## Structure
 
 - `backend/` — Django backend (to be implemented)
-- `frontend/` — Vite + TypeScript frontend
+- `frontend/` — Vite + React (JavaScript) frontend
